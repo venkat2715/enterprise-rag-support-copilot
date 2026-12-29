@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Demo keys for local use only; override with real secrets elsewhere.
+      ADMIN_API_KEY: ${ADMIN_API_KEY:-admin-demo-key}
+      AGENT_API_KEY: ${AGENT_API_KEY:-agent-demo-key}
+      VIEWER_API_KEY: ${VIEWER_API_KEY:-viewer-demo-key}
+      EMBEDDING_PROVIDER: ${EMBEDDING_PROVIDER:-local}
+      CONFIDENCE_THRESHOLD: ${CONFIDENCE_THRESHOLD:-0.12}
