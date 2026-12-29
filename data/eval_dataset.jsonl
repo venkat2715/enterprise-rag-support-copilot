@@ -1,0 +1,11 @@
+{"query": "How do I reset my password if I forgot it?", "expected_title": "Password Reset", "should_refuse": false}
+{"query": "How long is the password reset link valid?", "expected_title": "Password Reset", "should_refuse": false}
+{"query": "How do I request a refund for an invoice charge?", "expected_title": "Billing And Refunds", "should_refuse": false}
+{"query": "Where can I download invoices and update the payment card?", "expected_title": "Billing And Refunds", "should_refuse": false}
+{"query": "How do I configure SAML single sign-on with Okta?", "expected_title": "Sso Saml Setup", "should_refuse": false}
+{"query": "What causes a SAML audience or issuer error?", "expected_title": "Sso Saml Setup", "should_refuse": false}
+{"query": "What happens when I exceed the API rate limit and get a 429?", "expected_title": "Api Rate Limits", "should_refuse": false}
+{"query": "How often should API keys be rotated?", "expected_title": "Api Rate Limits", "should_refuse": false}
+{"query": "How can an admin export workspace data as CSV?", "expected_title": "Data Export", "should_refuse": false}
+{"query": "What is the airspeed velocity of an unladen swallow?", "expected_title": null, "should_refuse": true}
+{"query": "Who won the football match last night?", "expected_title": null, "should_refuse": true}
